@@ -11,13 +11,14 @@ Sizes on the koma grid: 2×2, 4×2, 4×4, 6×2, 2×4, 6×4 (columns × rows). On
 
 - Settings: up to 12 feeds (https only), in the order you like.
 - Nothing is preset: the piece reads only what you add.
+- Shows the last 24 hours (scroll for more); when that leaves room, older headlines fill it.
 
 日本語は下にあります（[日本語](#日本語)）
 
 ## Install
 
 KDE Store: right-click the desktop → Add or Manage Widgets… → Get New Widgets… → search “Koma RSS”.
-Or download the `.plasmoid` from [Releases](../../releases): `kpackagetool6 -t Plasma/Applet -i koma-rss-1.0.plasmoid`.
+Or download the `.plasmoid` from [Releases](../../releases): `kpackagetool6 -t Plasma/Applet -i koma-rss-1.1.plasmoid`.
 
 ## Develop
 
@@ -46,6 +47,7 @@ koma のマス目での大きさ: 2×2, 4×2, 4×4, 6×2, 2×4, 6×4（列×行�
 
 - 設定: 配信は 12 個まで（https のみ）、好きな順に
 - はじめから入っている配信はありません。入れたものだけを読みます
+- この 24 時間の見出しを出し（多ければスクロール）、場所が余るときは古い見出しも入るだけ出します
 
 入れ方: デスクトップを右クリック →「ウィジェットを追加・管理」→「新しいウィジェットを入手」で「Koma RSS」を探す。
 [リリース](../../releases)の `.plasmoid` を `kpackagetool6 -t Plasma/Applet -i` で入れても同じです。

@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// 見出しの一覧。この 24 時間の分をスクロールで見られる（日時の無い記事も出す）。触らずに 1 分半たつと先頭に戻る
+// 見出しの一覧。この 24 時間の分をスクロールで見られる（日時の無い記事も出す）。24 時間の分が少なく場所が余るときは、古いものも入るだけ出す（2026-12-03）。触らずに 1 分半たつと先頭に戻る
 import QtQuick
 import QtQuick.Layouts
 import org.kde.plasma.components as PC
@@ -13,6 +13,7 @@ Item {
     readonly property bool narrow: width < Kirigami.Units.gridUnit * 18
     readonly property real rowHeight: Kirigami.Units.gridUnit * (narrow ? 3.5 : 2.4)
     clip: true
+    readonly property int fit: Math.max(1, Math.floor(height / rowHeight)) // 場所に入る行の数
     readonly property var day: {
         const since = list.feedWidget.now.getTime() - 24 * 3600 * 1000
         return list.items.filter(i => !i.at || new Date(i.at).getTime() >= since)
@@ -31,7 +32,7 @@ Item {
             id: column
             width: flick.width
             Repeater {
-                model: list.day.length ? list.day : list.items.slice(0, 1)
+                model: list.day.length >= list.fit ? list.day : list.items.slice(0, Math.max(list.fit, list.day.length))
                 MouseArea {
                     required property var modelData
                     width: list.width
