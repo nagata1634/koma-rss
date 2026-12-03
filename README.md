@@ -7,6 +7,10 @@ Headlines from the feeds you add yourself (RSS / Atom). Click a headline to read
 
 ![Koma RSS](store/gallery.png)
 
+Every size (columns × rows on the koma grid):
+
+![Every size](store/sizes/sizes.png)
+
 Sizes on the koma grid: 2×2, 4×2, 4×4, 6×2, 2×4, 6×4 (columns × rows). On a normal desktop, resize it freely.
 
 - Settings: up to 12 feeds (https only), in the order you like.
@@ -44,6 +48,8 @@ License: MIT. A hobby project; replies may be slow.
 自分で入れた配信（RSS・Atom）の見出し。押すと元の記事を開きます。
 
 koma のマス目での大きさ: 2×2, 4×2, 4×4, 6×2, 2×4, 6×4（列×行）。普通のデスクトップでは自由な大きさで使えます。
+
+![大きさごとの見え方](store/sizes/sizes.png)
 
 - 設定: 配信は 12 個まで（https のみ）、好きな順に
 - はじめから入っている配信はありません。入れたものだけを読みます
