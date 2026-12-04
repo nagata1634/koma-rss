@@ -1,0 +1,14 @@
+Headlines from the feeds you add yourself (RSS / Atom). Click a headline to read it on the site.
+
+Made for koma, a grid desktop for KDE Plasma 6: https://store.kde.org/p/2383378 — it also works on its own as an ordinary widget.
+
+Sizes on the koma grid: 2×2, 4×2, 6×2, 2×4, 4×4, 6×4. The first picture shows every size.
+
+- Settings: up to 12 feeds (https only), in the order you like.
+- Nothing is preset: the piece reads only what you add.
+- Shows the last 24 hours (scroll for more); when that leaves room, older headlines fill it.
+
+Source: https://github.com/nagata1634/koma-rss
+
+日本語
+koma（マス目のデスクトップ）のための駒。自分で入れた配信（RSS / Atom）の見出しを出し、押すとサイトで読めます。はじめから入っている配信はありません（https だけ・12 個まで）。この 24 時間の見出しを出し、余白があれば古い見出しで埋めます。koma が無くても普通のウィジェットとして動きます。
